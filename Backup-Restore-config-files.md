@@ -29,6 +29,11 @@ sudo make install
 # Scripts usage
 The scripts bin2xml.sh and xml2bin.sh assume openssl path to be /usr/local/bin/openssl - default for 1.1.0j compiled from sources. If your OpenSSL with zlib support is located somewhere else, please edit the scripts to reflect the correct path.
 
+You can use the scripts to convert binary file to a human readable xml, adjust your settings, create binary file and upload.
+
+### Files created from the backup
+The xml structure gives you the power to create new files. In theory you could think about creating your own file by just adding a new eg. `<myfile>` tag under `<config>` directly. I didn't test it, but might be it's forbidden and you can alter only existing configuration files.
+
 ### Backup binary file to xml file conversion
 ```
 user@debian:~/scripts$ ./bin2xml.sh backup-AC2300-2019-01-10.bin
