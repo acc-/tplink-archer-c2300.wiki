@@ -10,5 +10,5 @@ Table of contents
   * [[Boot logs]]
 * SSH console
   * [[Limited SSH access without serial port]]
-  * [[Full SSH with root using Serial port]]
+  * [[Full SSH access with real root account]]
 * [[Cross-compiling]]
