@@ -4,7 +4,6 @@ Table of contents
 * [[Background information]]
 * [[Recovering broken filesystem]]
 * [[Backup/Restore files from original firmware|Backup Restore config files]]
-* [[Default config as XML]]
 * Accesing serial console
   * [[Serial UART]]
   * [[Boot logs]]
