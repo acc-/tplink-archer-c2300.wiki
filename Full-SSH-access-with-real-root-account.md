@@ -21,7 +21,7 @@ mount / -o rw,remount
 ```
 
 ## Copying new dropbear binary
-transfer the new dropbear binary to /usr/sbin
+Transfer the new dropbear binary to `/usr/sbin` overwriting the old file (you can backup the old one first if you wish). The easiest way is to transfer the file via pendrive, which will be automatically mounted as /mnt/sd1 when you plug it into the router. Don't forget to `chmod +x /usr/sbin/dropbear` :)
 
 ## Accessing /etc read-write
 Although you already have / mounted read-write, you don't have a real /etc (as it's copied during boot and mounted as ramfs). To do that, you need to mount original /
