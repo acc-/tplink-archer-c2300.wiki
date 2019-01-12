@@ -32,7 +32,10 @@ The scripts bin2xml.sh and xml2bin.sh assume openssl path to be /usr/local/bin/o
 You can use the scripts to convert binary file to a human readable xml, adjust your settings, create binary file and upload.
 
 ### Files created from the backup
-The xml structure gives you the power to create new files. In theory you could think about creating your own file by just adding a new eg. `<myfile>` tag under `<config>` directly. I didn't test it, but might be it's forbidden and you can alter only existing configuration files.
+The xml structure gives you the power to create new files. In theory you could think about creating your own file by just adding a new eg. `<myfile>` tag under `<config>` directly. I didn't test it, but might be it's forbidden and you can alter only existing configuration files. I found in strace logs that probably only these files are taken into account when performing Restore functionality:
+
+_access_control administration appflow autoreboot basic_security client_mgmt ddns dhcp dhcp6s diagnostic dnsproxy domain_login dos_protection dropbear feedback firewall fstab history_list ifttt_trigger igmpproxy imb iptv ledctrl ledpm locale luci mcproxy mcu minidlna modem nat network offline_download openvpn pc_insights portspeed pptpd protocol quicksetup radvd ripd samba security security_history sharecfg shn_dev_stats speed_test switch syslog sysmode system tfstats time_machine tm_parental_control tm_qos ucitrack uhttpd upnpd usbshare wake_up wireless wireless_schedule wportal_
+
 
 ### Backup binary file to xml file conversion
 ```
