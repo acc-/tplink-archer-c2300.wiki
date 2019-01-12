@@ -11,3 +11,4 @@ Table of contents
   * [[Limited SSH access without serial port]]
   * [[Full SSH access with real root account]]
 * [[Cross-compiling]]
+* [[Enabling OpenVPN client]]
