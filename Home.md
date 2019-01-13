@@ -1,6 +1,5 @@
 # TP-Link Archer C2300 adventure
 
-Table of contents
 * [[Background information]]
 * Setting up remote access
   * [[Recovering broken filesystem]]
