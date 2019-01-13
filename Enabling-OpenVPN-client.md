@@ -1,10 +1,10 @@
 # OpenVPN
-Original OpenVPN binary is quite old, v2.3.8. The new binary is v2.4.6. Download the files [here](https://github.com/acc-/tplink-archer-c2300/tree/master/cross-compiled-files)
+Original OpenVPN binary is quite old, v2.3.8. The new binary is v2.4.6. Download the files [here](https://github.com/acc-/tplink-archer-c2300/tree/master/cross-compiled-files). The github repository files use symbolic links, therefore please clone the repository under Linux, or use Windows with administrator rights, and git config `core.symlinks` set to `true`.
 
 Installation steps:
 - replace `/usr/sbin/openvpn`
-- extract openvpn-libs.tgz into `/usr/lib`
 - replace `/etc/init.d/openvpn`
+- copy libraries from `/usr/lib`
 - copy `busybox` into `/usr/local/bin` (do not override the original busybox, just in case…)
 - prepare your openvpn client config via uci, sample commands below
 
