@@ -52,3 +52,10 @@ exit 0
 
 ## Enjoy
 Reboot and pray to have a working router with ssh enabled over network :)
+
+## Persist your ssh server keys
+You will notice that every router restart causes server identity keys to be changed. To fix it, login to your box (once ssh is running), remount your `/etc` in read-write mode and copy the current keys to `/tmp/root/etc/dropbear` with this command:
+
+```
+cp /etc/dropbear/dropbear_*key /tmp/root/etc/dropbear/
+```
