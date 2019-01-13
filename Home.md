@@ -2,13 +2,16 @@
 
 Table of contents
 * [[Background information]]
-* [[Recovering broken filesystem]]
-* [[Backup/Restore files from original firmware|Backup Restore config files]]
-* Accesing serial console
+* Setting up remote access
+  * [[Recovering broken filesystem]]
+  * [[Backup/Restore files from original firmware|Backup Restore config files]]
+  * SSH console
+    * [[Limited SSH access without serial port]]
+    * [[Full SSH access with real root account]]
   * [[Serial UART]]
   * [[Boot logs]]
-* SSH console
-  * [[Limited SSH access without serial port]]
-  * [[Full SSH access with real root account]]
-* [[Cross-compiling]]
-* [[Enabling OpenVPN client]]
+* Software
+  * [[Cross-compiling]]
+  * [[Enabling OpenVPN client]]
+* Router playground
+  * [[Configuration persistence]]
