@@ -14,4 +14,4 @@ Table of contents
   * [[Cross-compiling]]
   * [[Enabling OpenVPN client]]
 * Router playground
-  * [[Configuration persistence]]
+  * [[Saving files permanently]]
