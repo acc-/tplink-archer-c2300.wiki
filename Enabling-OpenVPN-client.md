@@ -4,8 +4,7 @@ Original OpenVPN binary is quite old, v2.3.8. The new binary is v2.4.6. Download
 Installation steps:
 - replace `/usr/sbin/openvpn`
 - replace `/etc/init.d/openvpn`
-- copy libraries from `/usr/lib`
-- copy `busybox` into `/usr/local/bin` (do not override the original busybox, just in case…)
+- copy libraries from repo's `lib` subfolder to `/lib` on your router
 - prepare your openvpn client config via uci, sample commands below
 
 ## Sample OpenVPN client configuration
